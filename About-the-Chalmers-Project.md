@@ -1,0 +1,1 @@
+The **Chalmers Project** is a guerilla initiative fighting homelessness in Toronto, Ontario.
