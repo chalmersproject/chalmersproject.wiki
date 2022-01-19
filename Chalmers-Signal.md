@@ -11,3 +11,8 @@ with available space._
 - Better Living Center
     - **T.** (manager)
         - [Interview (2021-02-17)](https://github.com/chalmersproject/chalmersproject/wiki/Chalmers-Signal:-Research:-T.-at-Better-Living-Center)
+
+### Resources
+
+- [Outreach Template](https://github.com/chalmersproject/chalmersproject/wiki/Chalmers-Signal:-Research:-Shelter-Outreach-Template):
+  gather feedback and garner interest
