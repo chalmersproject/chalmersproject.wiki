@@ -1,1 +1,1 @@
-Welcome to the chalmersproject wiki!
+The Chalmers Project is a guerilla initiative fighting homelessness in Toronto, Ontario.
