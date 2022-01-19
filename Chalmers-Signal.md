@@ -1,7 +1,3 @@
-### Chalmers Cards
-
-> TODO: Write an up-to-speed on the **Chalmers Cards** initiative.
-
 # Chalmers Signal
 
 _A little internet-connected device that broadcasts real-time shelter occupancy
