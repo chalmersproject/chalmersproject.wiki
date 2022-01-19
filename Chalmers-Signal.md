@@ -10,6 +10,8 @@ with available space._
 
 ## Status
 
+> 📣 We need to do outreach, get feedback, and iterate!
+
 - [x] Research the problem (i.e. talk to shelter staff)
 - [x] Develop initial hardware and software prototypes
 - [ ] Follow-up with shelter staff, gather feedback
