@@ -1,5 +1,3 @@
-# Chalmers Signal
-
 _A little internet-connected device that broadcasts real-time shelter occupancy
 data, allowing for faster referrals for people seeking shelters, to shelters
 with available space._
