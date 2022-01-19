@@ -1,3 +1,11 @@
+## Interview
+
+- With: **T.**, a manager at the **Better Living Center**
+- When: 2021-02-17
+- Facilitated By: **Zach**
+
+---
+
 ## About the Better Living Center
 
 ### Questions
