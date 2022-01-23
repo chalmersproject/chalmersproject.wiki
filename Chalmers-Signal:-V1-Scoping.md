@@ -1,5 +1,3 @@
-# V1 Scoping
-
 ## Business Needs
 
 ### Our long term goal
