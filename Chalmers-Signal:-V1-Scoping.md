@@ -184,6 +184,6 @@ Zach:
 - bug report form
 - troubleshooting guide for support technicians
 
-## Prioritization Matrix 
+### Prioritization Matrix 
 
 See [this FigJam]( https://www.figma.com/file/rehIAbvmnza2UHSpMvDyTi/Chalmers-Signal-Prioritization-Matrix?node-id=11%3A31)!
