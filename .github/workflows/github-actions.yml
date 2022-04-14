@@ -4,7 +4,7 @@
   on:
     push:
       paths:
-        - "chalmersproject.wiki/**"
+        - "wiki/**"
       branches:
         - master
   jobs:
