@@ -1,0 +1,1 @@
+Notes from meetings with OCAD's Entrepreneurship advisor!
