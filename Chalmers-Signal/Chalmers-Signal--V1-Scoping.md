@@ -1,3 +1,5 @@
+[(Copy on Snopyta)](https://pad.snopyta.org/4r2sjcIITgquwrryHMxqQw?view)
+
 ## Business Needs
 
 ### Our long term goal
